@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 启动兜底底色：米白（与 Compose 主题 LightColors.bg 一致），避免启动白闪 -->
+    <color name="xm_bg">#FBF7F1</color>
+    <color name="ic_launcher_background">#D67A3E</color>
+</resources>

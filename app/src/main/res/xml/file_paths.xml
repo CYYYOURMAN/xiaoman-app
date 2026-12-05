@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- 「+」拍照的临时照片放 cache/photos/ -->
+    <cache-path name="photos" path="photos/" />
+    <!-- 「+」→ 指令 → 导出日志的 ZIP -->
+    <cache-path name="logs" path="." />
+</paths>

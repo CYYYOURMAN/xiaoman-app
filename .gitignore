@@ -1,0 +1,50 @@
+# 构建产物
+build/
+*/build/
+.gradle/
+.kotlin/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# 本地配置（含开发默认值/签名路径/密码，绝不入库）
+local.properties
+keystore.properties
+*.keystore
+*.jks
+*.p12
+*.pem
+signing.pass
+
+# 二进制资产：引擎/运行时/工具（走 Releases 分发，不入库）
+assets/
+app/src/main/jniLibs/
+*.so
+*.bin
+*.zip
+
+# 私人内容：人格/记忆/日记/聊天记录/世界数据
+persona/
+memory/
+diary/
+*MEMORY*
+*herlife*
+chat-export*
+*.jsonl
+
+# 日志与本地运行数据
+*.log
+logs/
+.dsh/
+local-*.json
+.env
+secrets/
+token.txt
+
+# 其他
+.idea/
+.DS_Store
+*.iml
+docs/screenshots/
+docs/reports/
