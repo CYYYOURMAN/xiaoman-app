@@ -64,3 +64,5 @@ MIT（引擎/依赖遵循各自许可：DSH、Termux、Node）
 - 从源码构建需自备：Android SDK 35、Gradle 8.11、Node/引擎归档（可从 Releases 或上游获取）；本地路径/默认值写在 `local.properties`（`local.properties.example` 有模板，**不入库**）。
 - 隐私检查：提交前跑 `bash scripts/check-privacy.sh`。
 - App 更新源：`https://github.com/CYYYOURMAN/xiaoman-app`。
+
+提交前自动隐私检查：bash scripts/install-hooks.sh（已装则自动生效）；发版：bash scripts/release.sh（隐私不过不出包）
